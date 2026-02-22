@@ -1,0 +1,298 @@
+{
+  "name": "Extended Buff Durations",
+  "description": "Makes selected maintenance buffs and shrines last longer (customizable)",
+  "author": "Xathian",
+  "version": "2.0",
+  "config": [
+    {
+      "id": "enabled",
+      "type": "checkbox",
+      "name": "Enable Mod",
+      "description": "Toggle the entire duration extension mod on or off.",
+      "defaultValue": true
+    },
+    {
+      "id": "skills",
+      "type": "section",
+      "name": "Skills",
+      "description": "Toggle and extend durations for specific character skills/buffs.",
+      "defaultExpanded": true,
+      "children": [
+        {
+          "id": "fade",
+          "type": "checkbox",
+          "name": "Assassin: Fade",
+          "description": "Enable to extend Fade duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "burst",
+          "type": "checkbox",
+          "name": "Assassin: Burst of Speed",
+          "description": "Enable to extend Burst of Speed duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "venom",
+          "type": "checkbox",
+          "name": "Assassin: Venom",
+          "description": "Enable to extend Venom duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "bladeshield",
+          "type": "checkbox",
+          "name": "Assassin: Blade Shield",
+          "description": "Enable to extend Blade Shield duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "shout",
+          "type": "checkbox",
+          "name": "Barbarian: Shout",
+          "description": "Enable to extend Shout duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "battleorders",
+          "type": "checkbox",
+          "name": "Barbarian: Battle Orders",
+          "description": "Enable to extend Battle Orders duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "battlecommand",
+          "type": "checkbox",
+          "name": "Barbarian: Battle Command",
+          "description": "Enable to extend Battle Command duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "frozenarmor",
+          "type": "checkbox",
+          "name": "Sorceress: Frozen Armor",
+          "description": "Enable to extend Frozen Armor duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "shiverarmor",
+          "type": "checkbox",
+          "name": "Sorceress: Shiver Armor",
+          "description": "Enable to extend Shiver Armor duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "chillingarmor",
+          "type": "checkbox",
+          "name": "Sorceress: Chilling Armor",
+          "description": "Enable to extend Chilling Armor duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "thunderstorm",
+          "type": "checkbox",
+          "name": "Sorceress: Thunder Storm",
+          "description": "Enable to extend Thunder Storm duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "energyshield",
+          "type": "checkbox",
+          "name": "Sorceress: Energy Shield",
+          "description": "Enable to extend Energy Shield duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "enchant",
+          "type": "checkbox",
+          "name": "Sorceress: Enchant",
+          "description": "Enable to extend Enchant duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "holyshield",
+          "type": "checkbox",
+          "name": "Paladin: Holy Shield",
+          "description": "Enable to extend Holy Shield duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "feralrage",
+          "type": "checkbox",
+          "name": "Druid: Feral Rage",
+          "description": "Enable to extend Feral Rage duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "maul",
+          "type": "checkbox",
+          "name": "Druid: Maul",
+          "description": "Enable to extend Maul duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "lycanthropy",
+          "type": "checkbox",
+          "name": "Druid: Lycanthropy",
+          "description": "Enable to extend Lycanthropy duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "innersight",
+          "type": "checkbox",
+          "name": "Amazon: Inner Sight",
+          "description": "Enable to extend Inner Sight duration to 8 hours.",
+          "defaultValue": true
+        },
+        {
+          "id": "slowmissiles",
+          "type": "checkbox",
+          "name": "Amazon: Slow Missiles",
+          "description": "Enable to extend Slow Missiles duration to 8 hours.",
+          "defaultValue": true
+        },
+		{
+          "id": "consume",
+          "type": "checkbox",
+          "name": "Warlock: Consume",
+          "description": "Enable to extend Consume duration to 8 hours.",
+          "defaultValue": true
+        },
+		{
+          "id": "eldritchblast",
+          "type": "checkbox",
+          "name": "Warlock: Eldritch Blast",
+          "description": "Enable to extend Eldritch Blast duration to 8 hours.",
+          "defaultValue": true
+        },
+		{
+          "id": "hexbane",
+          "type": "checkbox",
+          "name": "Warlock: Hex Bane",
+          "description": "Enable to extend Hex Bane duration to 8 hours.",
+          "defaultValue": true
+        },
+		{
+          "id": "hexsiphon",
+          "type": "checkbox",
+          "name": "Warlock: Hex Siphon",
+          "description": "Enable to extend Hex Siphon duration to 8 hours.",
+          "defaultValue": true
+        },
+		{
+          "id": "hexpurge",
+          "type": "checkbox",
+          "name": "Warlock: Hex Purge",
+          "description": "Enable to extend Hex Purge duration to 8 hours.",
+          "defaultValue": true
+        }
+      ]
+    },
+    {
+      "id": "shrines",
+      "type": "section",
+      "name": "Shrines",
+      "description": "Customize durations for shrine buffs (in minutes; 1+ only).",
+      "defaultExpanded": false,
+      "children": [
+        {
+          "id": "shrines_enabled",
+          "type": "checkbox",
+          "name": "Enable Shrine Duration Changes",
+          "description": "Toggle custom shrine durations on/off",
+          "defaultValue": false
+        },
+        {
+          "id": "shrines_armor_minutes",
+          "type": "number",
+          "name": "Armor Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_combat_minutes",
+          "type": "number",
+          "name": "Combat Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_resistfire_minutes",
+          "type": "number",
+          "name": "Resist Fire Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_resistcold_minutes",
+          "type": "number",
+          "name": "Resist Cold Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_resistlightning_minutes",
+          "type": "number",
+          "name": "Resist Lightning Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_resistpoison_minutes",
+          "type": "number",
+          "name": "Resist Poison Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_skill_minutes",
+          "type": "number",
+          "name": "Skill Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_manarecharge_minutes",
+          "type": "number",
+          "name": "Mana Recharge Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_stamina_minutes",
+          "type": "number",
+          "name": "Stamina Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        },
+        {
+          "id": "shrines_experience_minutes",
+          "type": "number",
+          "name": "Experience Shrine (minutes)",
+          "description": "Duration in minutes (minimum 1).",
+          "defaultValue": 30,
+          "min": 1,
+          "step": 1
+        }
+      ]
+    }
+  ]
+}
